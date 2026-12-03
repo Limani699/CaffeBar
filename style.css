@@ -34,11 +34,12 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* headerii */
 
 header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: left;
   padding: 15px 10px;
   background-color: var(--brown);
 }
@@ -75,6 +76,7 @@ header h3 {
   color: var(--golden-beige);
 }
 
+/* pjesa e hero posht header*/
 .hero {
   width: 100%;
   min-height: 600px;
@@ -776,3 +778,54 @@ footer {
         width: 100%;
     }
 }
+
+/* Meny hamburgere */
+
+.menu-toggle{
+  display: none;
+  background:none;
+  border:none;
+  color: var(--white);
+  font-size: 30px;
+  cursor: pointer;
+  margin-left: auto;
+
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+  header {
+        position: relative;
+        padding: 12px 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+      
+    }
+
+    .header-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--brown);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin: 0;
+        padding: 20px 0;
+        z-index: 1000;
+    }
+
+    .header-links.active {
+        display: flex;
+    }
+
+    .header-links a {
+        font-size: 16px;
+    }
+}
+  
