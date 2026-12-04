@@ -11,6 +11,7 @@
             <img src="Logo.png" alt="Logo">
             <h3>EXIT</h3>
             <button class="menu-toggle" aria-label="Hap Menyne" aria-expanded="false">☰</button>
+           
         </div>
         
         <div class="header-links">
@@ -18,6 +19,9 @@
            <a href="aboutus.html">ABOUT US</a>
            <a href="menu.html">MENU</a>
            <a href="contactus.html">CONTACT US</a>
+            <a href="#" class="cart">
+    🛒 Cart (<span id="cart-count">0</span>)
+</a>
         </div>
     </header>
 
@@ -31,51 +35,74 @@
     </div>
 </section>
 
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">Të gjitha</button>
+    <button class="filter-btn" data-filter="kafe">Kafe</button>
+    <button class="filter-btn" data-filter="pije">Pije</button>
+</div>
 
 <section class="menu-products">
     <div class="menu-cards">
 
 
-        <div class="product-card">
+        <div class="product-card"  data-category="kafe">
             <img src="images/classic.jpeg" alt="classiccoffe">
             <h3>Cappuccino</h3>
             <p>€2.50</p>
-            <button>Order Now</button>
+
+             <button class="order-btn" data-price="2.50">
+                Order Now
+             </button>
         </div>
 
-       <div class="product-card">
+       <div class="product-card"  data-category="kafe">
             <img src="images/caffelatte.jpeg" alt="caffelatte">
             <h3>Cafee Latte</h3>
             <p>€3.00</p>
-            <button>Order Now</button>
+            
+           <button class="order-btn" data-price="3.00">
+                Order Now
+             </button>
         </div>
 
-       <div class="product-card">
+       <div class="product-card"  data-category="kafe">
             <img src="images/americano.jpeg" alt="americano">
             <h3>Americano</h3>
             <p>€2.20</p>
-            <button>Order Now</button>
+
+           <button class="order-btn" data-price="2.20">
+                Order Now
+             </button>
         </div>
 
-        <div class="product-card">
+        <div class="product-card"  data-category="kafe">
             <img src="images/mocha.jpeg" alt="mocha">
             <h3>Mocha</h3>
             <p>€2.50</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="2.50">
+                Order Now
+             </button>
         </div>
 
-       <div class="product-card">
+       <div class="product-card"  data-category="kafe">
             <img src="images/icedlatte.jpeg" alt="icedlatte">
             <h3>Iced Latte</h3>
             <p>€3.00</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="3.00">
+                Order Now
+             </button>
         </div>
 
-        <div class="product-card">
+        <div class="product-card"  data-category="kafe">
             <img src="images/icedcoffe.jpeg" alt="icedccoffe">
             <h3>Cold Caffee</h3>
             <p>€3.50</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="3.50">
+                Order Now
+             </button>
         </div>
 </div>
   </section>
@@ -83,52 +110,75 @@
 <section class="drink-products">
     <div class="drink-cards">
 
-  <div class="product-card">
+  <div class="product-card"  data-category="pije">
             <img src="images/Mojito.jpeg" alt="Mojito">
             <h3>Mojito</h3>
             <p>€5.00</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="5.00">
+                Order Now
+             </button>
         </div>
 
 
-  <div class="product-card">
+  <div class="product-card"  data-category="pije">
             <img src="images/strawberry.jpeg" alt="Strawbery">
             <h3>Strawberry Cocktail</h3>
             <p>€5.50</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="5.50">
+                Order Now
+             </button>
         </div>
 
 
-       <div class="product-card">
+       <div class="product-card"  data-category="pije">
             <img src="images/pinacolada.jpeg" alt="pincolada">
             <h3>Pina Colada</h3>
             <p>€5.50</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="5.50">
+                Order Now
+             </button>
         </div>
 
 
-    <div class="product-card">
+    <div class="product-card"  data-category="pije">
             <img src="images/bluelagoon.jpeg" alt="Bluelagoon">
             <h3>Blue Lagoon</h3>
             <p>€5.00</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="5.00">
+                Order Now
+             </button>
         </div>
 
 
-   <div class="product-card">
+   <div class="product-card"  data-category="pije">
             <img src="images/cocktail.jpeg" alt="cocktail">
             <h3>Cocktail</h3>
             <p>€5.00</p>
-            <button>Order Now</button>
+
+              <button class="order-btn" data-price="5.00">
+                Order Now
+             </button>
         </div>
 
-  <div class="product-card">
+  <div class="product-card"  data-category="pije">
             <img src="images/tequila.jpeg" alt="Tequila">
             <h3>Tequila</h3>
             <p>€5.00</p>
-            <button>Order Now</button>
+
+            <button class="order-btn" data-price="5.00">
+                Order Now
+             </button>
         </div>
     </div>
+
+    <div class="cart-total">
+    <h3>Total: <span id="total-price">0.00€</span></h3>
+</div>
+
 </section>
 
 
@@ -157,6 +207,7 @@
                 Mon-Fri  7:00 AM - 10:00 PM<br>
                 Sat-Sun  8:00 AM - 11:00 PM
             </p>
+               <p id="opening-status"></p>
         </div>
 
     </div>

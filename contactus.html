@@ -77,28 +77,28 @@ We are always happy to welcome you!
 <h2>Send Us a Message</h2>
 <p>Fill out the form below and we'll get back to you.</p>
 
-<form>
+<form id="contact-form">
 <div class="input-group">
 <label>Your Name</label>
-<input type="text" placeholder="Enter your name" required>
+<input type="text" name= "name"  placeholder="Enter your name" required>
 </div>
 
 <div class="input-group">
 <label>Your Email</label>
-<input type="email" placeholder="Enter your email" required>
+<input type="email" name= "email" placeholder="Enter your email" required>
 </div>
 
 <div class="input-group">
 <label>Subject</label>
-<input type="text" placeholder="How can we help?">
+<input type="text" name="subject"  placeholder="How can we help?">
 </div>
 
 <div class="input-group">
 <label>Your Message</label>
-<textarea rows="5" placeholder="Write your message..." required></textarea>
-</div>
+<textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
 
 <button type="submit">Send Message <i class="fa-solid fa-arrow-right"></i></button>
+<p id="form-message"></p>
 </form>
 </div>
 
@@ -129,6 +129,7 @@ We are always happy to welcome you!
                 Mon-Fri  7:00 AM - 10:00 PM<br>
                 Sat-Sun  8:00 AM - 11:00 PM
             </p>
+            <p id="opening-status"></p>
         </div>
 
     </div>
