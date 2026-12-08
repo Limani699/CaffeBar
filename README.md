@@ -10,6 +10,7 @@ Qëllimi i projektit është të krijojë një faqe moderne, të thjeshtë për 
 
 - HTML – për strukturën e faqeve.
 - CSS – për dizajnin dhe stilizimin.
+- JavaScript – për funksionalitetin dhe ndërveprimin e faqes.
 - Media Queries – për përshtatjen e faqes në pajisje të ndryshme.
 
 ## Përmbajtja e projektit
@@ -25,14 +26,14 @@ Projekti përmban këto faqe:
 
 1. Shkarko ose klono projektin nga GitHub.
 2. Hape folderin `EXIT` në Visual Studio Code.
-3. Gjej fajllin `index.html`.
-4. Kliko me të djathtën mbi `index.html`.
-5. Zgjidh **Open with Live Server**.
-6. Faqja do të hapet automatikisht në shfletuesin e internetit.
+3. Sigurohu që të gjithë fajllat dhe folderi `images` janë në vendin e duhur.
+4. Gjej fajllin `index.html`.
+5. Kliko me të djathtën mbi `index.html`.
+6. Zgjidh **Open with Live Server**.
+7. Faqja do të hapet automatikisht në shfletuesin e internetit.
 
 Nëse nuk e ke të instaluar Live Server, mund ta instalosh nga Extensions në Visual Studio Code.
 
 ## Autorja
 
 Anila Limani
-<!-- test -->

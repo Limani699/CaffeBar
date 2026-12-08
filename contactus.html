@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Us</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"  href="style.css">
  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
  <header>
         <div class="logo">
-            <img src="Logo.png" alt="Logo">
+            <img src="images/Logo.png" alt="Logo">
             <h3>EXIT</h3>
               <button class="menu-toggle" aria-label="Hap Menyne" aria-expanded="false">☰</button>
         </div>
@@ -78,24 +78,26 @@ We are always happy to welcome you!
 <p>Fill out the form below and we'll get back to you.</p>
 
 <form id="contact-form">
+
 <div class="input-group">
-<label>Your Name</label>
-<input type="text" name= "name"  placeholder="Enter your name" required>
+<label for="name">Your Name</label>
+<input type="text" id= "name"  name="name" placeholder="Enter your name" required>
 </div>
 
 <div class="input-group">
-<label>Your Email</label>
-<input type="email" name= "email" placeholder="Enter your email" required>
+<label for="email">Your Email</label>
+<input type="email" id= "email" name="email"  placeholder="Enter your email" required>
 </div>
 
 <div class="input-group">
-<label>Subject</label>
-<input type="text" name="subject"  placeholder="How can we help?">
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject"  placeholder="How can we help?">
 </div>
 
 <div class="input-group">
-<label>Your Message</label>
-<textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+<label for="message">Your Message</label>
+<textarea id="message"  name="message" rows="5"  placeholder="Write your message..." required></textarea>
+</div>
 
 <button type="submit">Send Message <i class="fa-solid fa-arrow-right"></i></button>
 <p id="form-message"></p>
