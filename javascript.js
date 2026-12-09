@@ -10,6 +10,7 @@ menuToggle.addEventListener("click",function() {
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 const products = document.querySelectorAll(".product-card");
+const categoryTitles = document.querySelectorAll(".category-title");
 
 filterButtons.forEach(button => {
     button.addEventListener("click", function() {
@@ -22,6 +23,16 @@ filterButtons.forEach(button => {
                 product.style.display = "block";
             } else {
                 product.style.display = "none";
+            }
+
+        });
+
+        categoryTitles.forEach(title => {
+
+            if (filter === "all" || title.dataset.category === filter) {
+                title.style.display = "block";
+            } else {
+                title.style.display = "none";
             }
 
         });
